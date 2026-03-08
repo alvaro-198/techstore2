@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="cart.js"></script>
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">Tech<span>Store</span></div>
+    <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="productos.html" class="nav-link">Productos</a>
+        <a href="productos2.html" class="nav-link">Hardware</a> 
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+        <a href="chat.html" class="nav-link">Chat</a>
+        
+        <a href="#" class="cart-btn" data-cart-toggle>
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">Carrito</span>
+            <span id="cart-count" class="cart-badge">0</span>
+        </a>
+    </nav>
+</header>
+
+<!-- Botón flotante del carrito -->
+<button class="cart-floating-btn" data-cart-toggle>🛒</button>
+
+
+<section style="padding: 40px 8%; max-width: 600px; margin: auto; background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+    <h2>Contacto</h2>
+    <p><strong>Correo electrónico:</strong> <a href="mailto:soporte@techstore.com">soporte@techstore.com</a></p>
+    <p><strong>Teléfono:</strong> +34 912 345 678</p>
+    
+    <h3>Ubicación</h3>
+    <div style="width: 100%; height: 300px; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+        <iframe
+            src="https://maps.google.com/maps?q=Madrid,%20España&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+    </div>
+</section>
+
+<!-- PANEL CARRITO -->
+<div id="cart-panel" class="cart-panel">
+    <h2>🛒 Tu Carrito</h2>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+        <p>Total: <span id="cart-total">0€</span></p>
+        <button class="btn-buy">Finalizar Compra</button>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 TechStore &bull; Tecnología Premium
+</footer>
+
+</body>
+</html>

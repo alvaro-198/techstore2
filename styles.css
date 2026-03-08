@@ -1,0 +1,117 @@
+/* RESET Y BASES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #f3f3f5;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER PROFESIONAL (Glassmorphism) */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    height: 75px;
+    background: rgba(11, 11, 13, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.logo span { color: #00bfff; }
+
+.nav-menu { display: flex; align-items: center; gap: 25px; }
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-link:hover, .nav-link.active { color: #00bfff; }
+
+.cart-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 191, 255, 0.1);
+    border: 1px solid #00bfff;
+    padding: 8px 15px;
+    border-radius: 50px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cart-badge {
+    background: #fff;
+    color: #0b0b0d;
+    font-size: 12px;
+    padding: 2px 7px;
+    border-radius: 10px;
+    font-weight: 800;
+}
+
+/* HERO Y SECCIONES */
+.hero-banner { display: flex; justify-content: space-between; align-items: center; padding: 60px 8%; gap: 40px; }
+.hero-content h1 { font-size: 48px; margin-bottom: 15px; }
+.hero-content h1 span { color: #00bfff; }
+.img-main { width: 420px; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.2); }
+
+/* DESTACADOS */
+.featured-section { text-align: center; padding: 60px 8%; }
+.featured-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 25px; }
+.featured-card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); cursor: pointer; transition: 0.3s; }
+.featured-card:hover { transform: translateY(-5px); }
+.featured-card img { width: 100%; border-radius: 10px; }
+
+/* BUSCADOR (Corregido el tamaño) */
+#search {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 18px;
+    width: 100%;
+    max-width: 400px; /* Evita que se estire demasiado */
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* GRID DE PRODUCTOS */
+.grid { width: 90%; margin: auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; padding-bottom: 50px; }
+.item { background: #fff; padding: 20px; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+.item img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+.precio { font-size: 22px; font-weight: 700; color: #00bfff; margin: 10px 0; }
+.add-cart, .btn-primary { background: #0b0b0d; color: #fff; padding: 12px 25px; border-radius: 8px; border: none; cursor: pointer; text-decoration: none; display: inline-block; transition: 0.3s; }
+.add-cart:hover, .btn-primary:hover { background: #00bfff; }
+
+/* AUTH (LOGIN/REGISTER) */
+.auth-container { width: 100%; max-width: 400px; margin: 60px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+.auth-form input { width: 100%; padding: 12px; margin: 10px 0; border-radius: 6px; border: 1px solid #ccc; }
+
+/* MODAL INFO */
+.modal { display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); backdrop-filter: blur(5px); }
+.modal-content { background: white; margin: 10% auto; padding: 30px; border-radius: 15px; width: 90%; max-width: 500px; position: relative; text-align: center; }
+.close-modal { position: absolute; right: 20px; top: 10px; font-size: 30px; cursor: pointer; }
+
+/* FOOTER */
+footer { background: #0b0b0d; color: white; text-align: center; padding: 30px; margin-top: auto; }

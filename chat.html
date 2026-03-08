@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Soporte</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="chat.css">
+    <script defer src="script.js"></script>
+    <script defer src="chat.js"></script>
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">Tech<span>Store</span></div>
+    <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="productos.html" class="nav-link">Productos</a>
+        <a href="productos2.html" class="nav-link">Hardware</a> 
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+        <a href="chat.html" class="nav-link active">Chat</a>
+        
+        <a href="#" class="cart-btn" data-cart-toggle>
+            <span class="cart-icon">🛒</span>
+            <span id="cart-count" class="cart-badge">0</span>
+        </a>
+    </nav>
+</header>
+
+<div class="chat-container">
+    <div class="chat-header">
+        <h2>Asistente Virtual</h2>
+        <button id="help-btn">¿En qué puedo ayudarte? ❓</button>
+    </div>
+
+    <div id="help-menu" class="help-menu hidden">
+        <p>Consultas frecuentes:</p>
+        <button onclick="sendHelp('¿Hacéis envíos?')">📦 Envíos</button>
+        <button onclick="sendHelp('¿Qué métodos de pago aceptáis?')">💳 Pagos</button>
+        <button onclick="sendHelp('¿Qué garantía tienen los productos?')">🛡️ Garantía</button>
+        <button onclick="sendHelp('ver productos')">🛒 Ver Productos</button>
+    </div>
+
+    <div id="chat-messages" class="chat-box">
+        </div>
+
+    <div class="chat-input-area">
+        <input type="text" id="chat-input" placeholder="Escribe tu mensaje aquí..." autocomplete="off">
+        <button id="send-btn">Enviar</button>
+    </div>
+</div>
+
+<footer>
+    © 2026 TechStore • Tecnología Premium
+</footer>
+
+</body>
+</html>

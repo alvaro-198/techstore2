@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Tecnología Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="cart.js"></script>
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">Tech<span>Store</span></div>
+    <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="productos.html" class="nav-link">Productos</a>
+        <a href="productos2.html" class="nav-link">Hardware</a> 
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+        <a href="chat.html" class="nav-link">Chat</a>
+        
+        <a href="#" class="cart-btn" data-cart-toggle>
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">Carrito</span>
+            <span id="cart-count" class="cart-badge">0</span>
+        </a>
+    </nav>
+</header>
+
+<section class="hero-banner">
+    <div class="hero-content">
+        <h1 id="welcome-title">Bienvenido a <span>TechStore</span></h1>
+        <p id="user-greeting" style="color: #00bfff; font-weight: 700; font-size: 28px; margin-bottom: 15px; display: none;"></p>
+        <p>La tienda líder en productos tecnológicos premium. Portátiles, componentes, gaming y más.</p>
+        <a href="productos.html" class="btn-primary">Explorar Productos</a>
+        <button id="logout-btn" style="display:none; margin-top: 20px; background: none; border: 1px solid #00bfff; color: #00bfff; padding: 8px 15px; border-radius: 8px; cursor: pointer; font-weight: 600;">
+            Cerrar Sesión
+        </button>
+    </div>
+    <div class="hero-images">
+        <img src="images/13.jpeg" class="img-main">
+    </div>
+</section>
+
+<section class="featured-section">
+    <h2>Destacados</h2>
+    <div class="featured-grid">
+        <div class="featured-card" onclick="openModal('portatiles')">
+            <img src="images/14.jpeg">
+            <h3>Portátiles Gaming</h3>
+        </div>
+        <div class="featured-card" onclick="openModal('teclados')">
+            <img src="images/15.png">
+            <h3>Teclados Mecánicos</h3>
+        </div>
+        <div class="featured-card" onclick="openModal('monitores')">
+            <img src="images/17.jpeg">
+            <h3>Monitores</h3>
+        </div>
+        <div class="featured-card" onclick="openModal('auriculares')">
+            <img src="images/18.jpeg">
+            <h3>Auriculares Premium</h3>
+        </div>
+    </div>
+</section>
+
+<div id="info-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <div id="modal-body">
+            </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 TechStore • Tecnología Premium
+</footer>
+
+</body>
+</html>

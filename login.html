@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="cart.js"></script>
+    <script defer src="auth.js"></script>
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo">Tech<span>Store</span></div>
+    <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Inicio</a>
+        <a href="productos.html" class="nav-link">Productos</a>
+        <a href="productos2.html" class="nav-link">Hardware</a> 
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="contacto.html" class="nav-link">Contacto</a>
+        <a href="chat.html" class="nav-link">Chat</a>
+        
+        <a href="#" class="cart-btn" data-cart-toggle>
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">Carrito</span>
+            <span id="cart-count" class="cart-badge">0</span>
+        </a>
+    </nav>
+</header>
+
+<div class="auth-container">
+    <h2>Iniciar Sesión</h2>
+    <form class="auth-form">
+        <label>Email</label>
+        <input type="email" placeholder="correo@ejemplo.com" required>
+
+        <label>Contraseña</label>
+        <input type="password" placeholder="********" required>
+
+        <button type="submit" class="btn-primary" id="btn-login">Entrar</button>
+        <p>¿No tienes cuenta? <a href="register.html">Registrarse</a></p>
+    </form>
+</div>
+
+<footer>
+    © 2025 TechStore • Tecnología Premium
+</footer>
+
+</body>
+</html>
